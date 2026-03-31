@@ -1,0 +1,17 @@
+.commentContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 200px;
+    margin-right: 800px;
+    padding: 15px;
+     border: 1px solid black;
+    background-color: rgb(117, 29, 29);
+    color: white;
+    border-radius: 10px;
+    min-width: 220px;
+    
+}
